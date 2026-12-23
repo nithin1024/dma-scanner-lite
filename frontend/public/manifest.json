@@ -1,0 +1,10 @@
+{
+  "name": "DMA Scanner Lite",
+  "short_name": "DMA Lite",
+  "description": "Ultra-Fast Live NIFTY Option Chain & Heavyweight Volume Terminal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070B14",
+  "theme_color": "#070B14",
+  "icons": []
+}
